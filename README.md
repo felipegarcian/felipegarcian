@@ -2,9 +2,33 @@
 
 **I build things to find out how they work.**
 
-Delivery leader and AI builder in Medellín, Colombia. Mostly software — agents, study tools, the occasional game.
+Delivery leader, software engineer, and applied AI builder based in Medellín, Colombia.
+
+I have 15+ years of experience in technology, from hands-on development to leading enterprise software delivery for international clients.
+
+I'm interested in what happens when established engineering practices meet emerging AI capabilities. I enjoy experimenting with new tools, comparing providers, building flexible architectures, and turning ideas into working software.
 
 ## What I'm building
+
+### MarketLens | Machine Learning & AI Engineering
+
+MarketLens started as a machine learning project during the Estud-IA artificial intelligence program. I used it as an opportunity to explore the engineering work involved in taking an ML experiment beyond a notebook.
+
+The application investigates five-day stock return projections for Ecopetrol and Bancolombia, with an emphasis on uncertainty, reproducibility, and honest evaluation.
+
+Beyond model development, I experimented with:
+
+- Walk-forward validation and reproducible ML pipelines.
+- FastAPI and AI agents connected to model results.
+- Interchangeable LLM providers, including Groq, OpenRouter, and local models.
+- Automated testing, CI/CD, and cloud deployment.
+- Model limitations, error analysis, and uncertainty reporting.
+
+The project remains experimental. Its value is in the engineering process and the lessons learned, not in claiming reliable financial predictions.
+
+[Repository](https://github.com/felipegarcian/marketlens) | [Live application](https://marketlens-6xix.onrender.com/index.html?lang=en#proyeccion)
+
+### Other projects
 
 **Agentic Delivery Toolset** — a private suite of agents and workflows built to help companies and enterprises turn delivery knowledge into operational tools. It drafts plans, surfaces dependencies and risks, and reduces reporting work so teams can focus on decisions and execution. The vision is to make delivery infrastructure practical, reusable, and valuable across projects and organizations.
 
@@ -33,7 +57,7 @@ Delivery leadership where AI does real work in the pipeline, not demo work. That
 
 Five years as a developer (.NET, SQL Server), delivery ever since — 15+ years total, most of it building enterprise software for US clients from Colombia. PMP®, Scrum Master, Azure AI Engineer Associate, and a standing habit of learning whatever technology looks worth the time — right now that's AI.
 
-Full history is on [LinkedIn](https://www.linkedin.com/in/luis-felipe-garcia/).
+Full history is on [LinkedIn](https://www.linkedin.com/in/luis-felipe-garcia-naranjo/).
 
 ## Get in touch
 
